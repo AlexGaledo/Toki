@@ -103,7 +103,7 @@ jobs:
       - name: Build + upload to a draft release
         id: tauri
         if: startsWith(github.ref, 'refs/tags/')
-        uses: tauri-apps/tauri-action@1deb371b0cd8bd54025b384f1cd735e725c4060f # v1.0.0
+        uses: tauri-apps/tauri-action@2bdb93444bec41549fade7826d20ae1631b599eb # v1.0.1
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           # Optional account project, baked into the desktop binary (option_env! in lib.rs). Unset secrets
@@ -215,7 +215,7 @@ jobs:
       # Gatekeeper asks the user to allow it once (docs/RELEASING.md).
       - name: Build + upload to the draft release
         if: startsWith(github.ref, 'refs/tags/')
-        uses: tauri-apps/tauri-action@1deb371b0cd8bd54025b384f1cd735e725c4060f # v1.0.0
+        uses: tauri-apps/tauri-action@2bdb93444bec41549fade7826d20ae1631b599eb # v1.0.1
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           POCKETROCKET_SUPABASE_URL: ${{ secrets.POCKETROCKET_SUPABASE_URL }}
